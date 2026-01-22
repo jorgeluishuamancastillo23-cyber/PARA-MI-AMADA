@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARA MI AMADA (CARTA DE AMOR)</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>PARA MI ESPOSA HERMOSA</strong>
+                        <p>
+                            MI AMOR: Te dejo esta carta para decirte lo mucho que te amo gracias por el apoyo
+                            y cariño que me das eres todo para mi y la unica en mi vida, eres lo mas bonito de mi vida
+                            te amo hasta el infinito y mas alla mi vida entera muah
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        });
+    </script>
+</body>
+</html>
